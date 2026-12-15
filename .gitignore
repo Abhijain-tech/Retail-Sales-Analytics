@@ -1,0 +1,30 @@
+
+# Large datasets and generated cleaned data
+dataset/*.csv
+dataset/*.zip
+dataset/*.xlsx
+
+# Python environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+# Excel datasets in any folder
+*.xlsx
